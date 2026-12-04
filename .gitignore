@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sql
+*.sqlite*
+wp-config.php
+wp-content/uploads/
+node_modules/
+vendor/
+__pycache__/
+*.log
+secrets/
+backups/
